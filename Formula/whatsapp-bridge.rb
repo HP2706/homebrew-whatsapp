@@ -1,9 +1,9 @@
 class WhatsappBridge < Formula
   desc "Local WhatsApp bridge for finding chats and messages"
   homepage "https://github.com/HansPeter-tenfifty/whatsapp-mcp"
-  url "https://github.com/HansPeter-tenfifty/whatsapp-mcp/releases/download/v0.1.5/WhatsApp-Bridge-macOS-Apple-Silicon-cli.tar.gz"
-  version "0.1.5"
-  sha256 "d672c8377251f7df22aa0cd37b44d08c6e02abae40bad2cb9019069f471ae080"
+  url "https://github.com/HansPeter-tenfifty/whatsapp-mcp/releases/download/v0.1.6/WhatsApp-Bridge-macOS-Apple-Silicon-cli.tar.gz"
+  version "0.1.6"
+  sha256 "93e730c02f1d2858e348dfa8240d338e063ec0c225d0173d014d5832452b1b12"
   license "MIT"
 
   depends_on arch: :arm64
@@ -19,7 +19,8 @@ class WhatsappBridge < Formula
   def caveats
     <<~EOS
       Run whatsapp-bridge setup-chatgpt to pair and add the ChatGPT Work plugin source.
-      Use whatsapp-bridge stop before uninstalling.
+      Run whatsapp-bridge setup-imessage to enable Apple Messages on macOS 14 or later.
+      Run whatsapp-bridge update to upgrade. Use whatsapp-bridge stop before uninstalling.
     EOS
   end
 
