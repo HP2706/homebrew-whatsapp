@@ -1,14 +1,16 @@
-# WhatsApp Bridge for Homebrew
+# Messages Bridge for Homebrew
 
-Install the prebuilt bridge on an Apple Silicon Mac with Homebrew.
+Connect WhatsApp, iMessage and SMS to ChatGPT and Claude Desktop on an Apple Silicon Mac.
+
+[Follow the setup guide](https://github.com/HansPeter-tenfifty/whatsapp-mcp#set-up-on-a-mac) for Homebrew installation, pairing and desktop app setup.
 
 ```sh
-brew install hp2706/whatsapp/whatsapp-bridge
-whatsapp-bridge setup-chatgpt
+brew install HP2706/whatsapp/messages-bridge
+messages-bridge start
 ```
 
-Scan the QR code using Linked Devices in WhatsApp on your phone. Restart ChatGPT Desktop and open **Work → Plugins → WhatsApp Local → WhatsApp Bridge → Install**.
+Scan the QR code in WhatsApp under **Linked Devices → Link a Device**. Both desktop apps use the same pairing.
 
-To pause background sync, run `whatsapp-bridge stop`.
+On macOS 14 or later, run `messages-bridge setup-imessage` to enable Apple Messages and contact names.
 
-Run `whatsapp-bridge update` for future Homebrew upgrades. The bridge keeps its local message history and WhatsApp pairing. On macOS 14 or later, `whatsapp-bridge setup-imessage` enables Apple Messages.
+Existing users can run `brew update && whatsapp-bridge update` to get the new command. Both command names use the same installation, pairing and history.
