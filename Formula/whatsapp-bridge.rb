@@ -1,9 +1,9 @@
 class WhatsappBridge < Formula
   desc "Local WhatsApp bridge for finding chats and messages"
   homepage "https://github.com/HansPeter-tenfifty/whatsapp-mcp"
-  url "https://github.com/HansPeter-tenfifty/whatsapp-mcp/releases/download/v0.1.8/WhatsApp-Bridge-macOS-Apple-Silicon-cli.tar.gz"
-  version "0.1.8"
-  sha256 "aa327ecc18d8ad54bb524e3390cc030035054e7b096beb4e2b498991fb0b373d"
+  url "https://github.com/HansPeter-tenfifty/whatsapp-mcp/releases/download/v0.1.9/WhatsApp-Bridge-macOS-Apple-Silicon-cli.tar.gz"
+  version "0.1.9"
+  sha256 "ae794b15e399b90cb8477e0bf6066e6137edfa0abc16475d6064842cefcc45be"
   license "MIT"
 
   depends_on arch: :arm64
