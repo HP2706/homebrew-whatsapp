@@ -1,8 +1,9 @@
-class WhatsappBridge < Formula
+class PersonalMessages < Formula
   desc "Search WhatsApp, iMessage and SMS from ChatGPT and Claude Desktop"
   homepage "https://github.com/HansPeter-tenfifty/personal-messages"
   url "https://github.com/HansPeter-tenfifty/personal-messages/releases/download/v0.1.10/Personal-Messages-macOS-Apple-Silicon-cli.tar.gz"
   version "0.1.10"
+  revision 1
   sha256 "44f1c879eae2de7fed5332d19d51ff07676da9b6f4459f856e1ecb52562c17ae"
   license "MIT"
 
@@ -10,6 +11,10 @@ class WhatsappBridge < Formula
   depends_on macos: :ventura
 
   def install
+    if version == "0.1.10"
+      inreplace "Start WhatsApp.command", "hp2706/whatsapp/whatsapp-bridge",
+                "hanspeter-tenfifty/personal-messages/personal-messages"
+    end
     libexec.install "python", "whatsapp-bridge", "whatsapp-mcp-server",
                     ".agents", "plugins", "Start WhatsApp.command", "LICENSE"
     (bin/"personal-messages").write_env_script libexec/"Start WhatsApp.command",
