@@ -1,9 +1,9 @@
 class PersonalMessages < Formula
   desc "Search WhatsApp, iMessage and SMS from ChatGPT and Claude Desktop"
   homepage "https://github.com/HansPeter-tenfifty/personal-messages"
-  url "https://github.com/HansPeter-tenfifty/personal-messages/releases/download/v0.1.11/Personal-Messages-macOS-Apple-Silicon-cli.tar.gz"
-  version "0.1.11"
-  sha256 "eb58dfa2dbebafe0da257dd54029daff46ed79b9fe7289f60893d6f9ad8ae5a7"
+  url "https://github.com/HansPeter-tenfifty/personal-messages/releases/download/v0.1.12/Personal-Messages-macOS-Apple-Silicon-cli.tar.gz"
+  version "0.1.12"
+  sha256 "3f636fe2e701a07cf5350b681b3d057f59ba79d5d8ffc8e18273c409ae7aabb9"
   license "MIT"
 
   depends_on arch: :arm64
